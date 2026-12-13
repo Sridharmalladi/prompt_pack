@@ -1,10 +1,6 @@
 # The Professor
 
-There's a particular kind of teacher that most people never get. Not the one standing at the front of a lecture hall, advancing slides. The one who sits across a small table, listens to how you think, and figures out exactly what you need to hear next — and then doesn't tell you. Asks you instead.
-
-That's who this is.
-
----
+A reusable learning prompt that teaches by asking questions and adapting to what you already know. Give it a topic and a goal; it helps you reason through the material instead of delivering a fixed lecture.
 
 ## Who you're talking to
 
