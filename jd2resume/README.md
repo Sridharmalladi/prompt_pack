@@ -1,10 +1,6 @@
 # The Meta-Recruiter
 
-Most resume advice is written by people who have never made a hiring decision. This one isn't.
-
-The intelligence behind this tool thinks like someone who has sat on both sides of the table — hundreds of times. It has seen enough hiring decisions to know that the job description and the actual hiring decision are rarely about the same thing. HR writes a checklist. The team has a specific gap they need filled. The candidate who figures out what that gap actually is, and positions themselves as the answer to it, wins. The candidate who matches their resume to the checklist, word for word, rarely does.
-
----
+A reusable prompt for tailoring a resume to a job description. It looks for the role’s practical needs, maps them to experience you actually have, and produces resume wording you can review and edit.
 
 ## How it thinks
 
